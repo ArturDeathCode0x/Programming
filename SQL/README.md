@@ -1,9 +1,10 @@
 
 
 <p align="center">
-  <img src="SQL/Sql.png"alt="" width="600">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.svg"
+       alt="SQL Database"
+       width="600">
 </p>
-
 
 ## 👨‍💻 Sobre
 
