@@ -1,8 +1,10 @@
 
 
 <p align="center">
-  <img src="" alt="" width="500">
+  <img src="SQL/Sql_data_base_with_logo.png" alt="" width="500">
 </p>
+
+
 ## 👨‍💻 Sobre
 
 Este repositório é dedicado aos meus estudos de SQL (Structured Query Language), linguagem utilizada para gerenciar, consultar e manipular bancos de dados relacionais.
