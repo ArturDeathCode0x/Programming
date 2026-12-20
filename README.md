@@ -48,7 +48,7 @@ A estrutura abaixo organiza os diretórios de forma modular para facilitar a con
 | [`sql/`](SQL/) | **MySQL** | Modelagem relacional, consultas avançadas, transações e prevenção de *SQL Injection*. |
 | [`java/`](Java/) | **Java** | Programação Orientada a Objetos (POO), coleções, exceções e persistência via JDBC. |
 | [`c/`](C/) | **C** | Gerenciamento de memória, ponteiros, estruturas de dados e programação de baixo nível. |
-| [`python/`](python/) | **Python** | Algoritmos, manipulação de arquivos, consumo de APIs e automação de processos. |
+| [`python/`](Python/) | **Python** | Algoritmos, manipulação de arquivos, consumo de APIs e automação de processos. |
 | [`bash/`](Bash-Shell/) | **Bash** | Automação administrativa, manipulação de processos e *Shell Scripting* em Linux. |
 
 ```text
