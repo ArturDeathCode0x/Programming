@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="SQL.png" alt="" width="600">
+  <img src="SQL/Sql.png"alt="" width="600">
 </p>
 
 
