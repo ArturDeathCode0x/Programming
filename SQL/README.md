@@ -1,8 +1,8 @@
-# 🗄️ SQL — Estudos e Laboratórios
 
-<img src="https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Em%20Aprendizado-green?style=for-the-badge" />
 
+<p align="center">
+  <img src="" alt="" width="500">
+</p>
 ## 👨‍💻 Sobre
 
 Este repositório é dedicado aos meus estudos de SQL (Structured Query Language), linguagem utilizada para gerenciar, consultar e manipular bancos de dados relacionais.
