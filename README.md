@@ -49,7 +49,7 @@ A estrutura abaixo organiza os diretórios de forma modular para facilitar a con
 | [`java/`](./java) | **Java** | Programação Orientada a Objetos (POO), coleções, exceções e persistência via JDBC. |
 | [`c/`](./c) | **C** | Gerenciamento de memória, ponteiros, estruturas de dados e programação de baixo nível. |
 | [`python/`](./python) | **Python** | Algoritmos, manipulação de arquivos, consumo de APIs e automação de processos. |
-| [`bash/`](./bash) | **Bash** | Automação administrativa, manipulação de processos e *Shell Scripting* em Linux. |
+| [`bash/`](Bash-Shell/) | **Bash** | Automação administrativa, manipulação de processos e *Shell Scripting* em Linux. |
 
 ```text
 Programming/
