@@ -1,11 +1,15 @@
-
+<h1 align="center">🗄️ SQL na Prática</h1>
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.svg"
-       alt="SQL Database"
-       width="600">
+  <img src="banco-de-dados.png" alt="Banco de dados e SQL" width="600">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/status-em%20constru%C3%A7%C3%A3o-ff69b4?style=for-the-badge">
+</p>
 ## 👨‍💻 Sobre
 
 Este repositório é dedicado aos meus estudos de SQL (Structured Query Language), linguagem utilizada para gerenciar, consultar e manipular bancos de dados relacionais.
